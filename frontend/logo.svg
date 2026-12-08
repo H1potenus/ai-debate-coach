@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DebateCoach">
+  <defs>
+    <linearGradient id="dc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b5bf0"/>
+      <stop offset="1" stop-color="#a046f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#dc-bg)"/>
+  <!-- the partner's bubble (behind) -->
+  <path d="M30 11h21a6 6 0 0 1 6 6v11a6 6 0 0 1-6 6h-1v6l-7-6H30a6 6 0 0 1-6-6V17a6 6 0 0 1 6-6z" fill="#fff" fill-opacity=".38"/>
+  <!-- your bubble (front) with a voice wave -->
+  <path d="M13 22h23a6 6 0 0 1 6 6v13a6 6 0 0 1-6 6H22l-8 7v-7h-1a6 6 0 0 1-6-6V28a6 6 0 0 1 6-6z" fill="#fff"/>
+  <g stroke="#5b5bf0" stroke-width="3.2" stroke-linecap="round">
+    <path d="M15 32.5v4"/><path d="M20.5 29v11"/><path d="M26 31v7"/><path d="M31.5 27.5v14"/><path d="M37 32v5"/>
+  </g>
+</svg>

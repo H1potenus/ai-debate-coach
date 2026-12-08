@@ -1,0 +1,17 @@
+# Personal data and secrets - never commit
+.env
+data/
+*.db
+*.wav
+*.mp3
+*.webm
+
+# Build output and tooling
+.venv/
+venv/
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+graphify-out/
